@@ -1,86 +1,105 @@
-# Planificateur de Révisions
 
-Une application simple avec interface graphique et mode console pour gérer et planifier des sessions d'étude. Ce projet utilise la bibliothèque `raygui` pour l'interface graphique et propose des fonctionnalités comme l'ajout, la modification, la suppression, la recherche et le tri des sessions d'étude.
+# 📚 Planificateur de Révisions
 
-## Fonctionnalités
+Une application C pour gérer et planifier vos sessions d’étude, avec une **interface graphique** (GUI) utilisant `raylib`/`raygui`, ainsi qu’un **mode console**.
 
-- **Ajouter des sessions** : Ajoutez de nouvelles sessions d'étude avec des détails comme la matière, la date, la durée et la priorité.
-- **Modifier des sessions** : Modifiez les sessions existantes.
-- **Supprimer des sessions** : Supprimez des sessions du planificateur.
-- **Rechercher des sessions** : Recherchez des sessions par matière ou date.
-- **Trier les sessions** : Triez les sessions par priorité ou date.
-- **Sauvegarder/Charger** : Sauvegardez le planificateur dans un fichier et chargez-le ultérieurement.
-- **Modes Console et GUI** : Exécutez l'application en mode console ou en mode GUI.
+---
 
-## Prérequis
+## ✨ Fonctionnalités
 
-- **raylib** : La bibliothèque `raylib` est utilisée pour le rendu graphique. Téléchargez-la depuis [le site officiel de raylib](https://www.raylib.com/).
-- **raygui.h** : Le fichier `raygui.h` est inclus dans ce dépôt. Assurez-vous qu'il se trouve dans le même répertoire que les fichiers source.
+- ✅ Ajouter, modifier et supprimer des sessions d’étude
+- 🔍 Rechercher par matière ou date
+- 📅 Trier par priorité ou date
+- 💾 Sauvegarder/charger les données depuis un fichier
+- 🖥️ Interface graphique avec `raygui`
+- 🧑‍💻 Mode console disponible en option
 
-## Installation
+---
+
+## 📁 Structure du projet
+
+.
+├── main1.c # Point d’entrée principal
+├── gui1.c # Interface graphique avec raygui
+├── planner.h # En-têtes partagés (structs, prototypes…)
+├── raygui.h # Bibliothèque GUI utilisée (raygui)
+├── README.md # Documentation du projet
+
+---
+
+## ⚙️ Prérequis
+
+- [raylib](https://www.raylib.com/) installé et configuré sur votre machine
+- Le fichier `raygui.h` (fourni dans le dépôt)
+
+---
+
+## 🛠️ Installation
 
 1. Clonez le dépôt :
-    ```bash
-    git clone https://github.com/your-username/your-repo-name.git
-    cd your-repo-name
-    ```
+   ```bash
+   git clone https://github.com/sirine-db/-Planificateur-de-R-visions.git
+   cd "-Planificateur-de-R-visions"
+   ```
 
 2. Installez raylib :
-    - Téléchargez et installez raylib depuis [le site officiel de raylib](https://www.raylib.com/).
-    - Configurez correctement les chemins d'inclusion et de bibliothèque de raylib.
+
+Téléchargez depuis raylib.com
+
+Configurez les chemins d’inclusion et de bibliothèque (sous Windows)
 
 3. Compilez le projet :
     ```bash
     gcc -o planner main1.c gui1.c -I"C:/raylib/raylib/src" -L"C:/raylib/raylib/src" -lraylib -lopengl32 -lgdi32 -lwinmm
     ```
 
-## Utilisation
+---
 
-- **Mode GUI** : Pour exécuter l'application en mode GUI :
-  ```bash
-  .\planner.exe
-  ```
+## ▶️ Utilisation
 
-- **Mode Console** : Pour exécuter l'application en mode console :
-  ```bash
-  .\planner.exe --console
-  ```
+Mode graphique (GUI) :
+   ```bash
+   .\planner.exe
+   ```
 
-## Structure des fichiers
+Mode console :
+   ```bash
+   .\planner.exe --console
+   ```
 
-```
-.
-├── main1.c          # Point d'entrée principal de l'application
-├── gui1.c           # Implémentation de l'interface graphique avec raygui
-├── planner.h        # Fichier d'en-tête partagé pour les variables globales et les déclarations de fonctions
-├── raygui.h         # Fichier d'en-tête de la bibliothèque raygui
-├── README.md        # Documentation du projet
-```
+---
 
-## Dépendances
+## 🧩 Dépendances
 
-- **raylib** : Utilisé pour le rendu de l'interface graphique.
-- **raygui** : Une bibliothèque GUI simple et facile à utiliser en mode immédiat.
+- raylib — moteur graphique
+- raygui — interface utilisateur simple pour raylib
 
-## Comment contribuer
+---
+
+## 🤝 Contribuer
 
 1. Forkez le dépôt.
-2. Créez une nouvelle branche :
-    ```bash
-    git checkout -b feature-name
-    ```
-3. Apportez vos modifications et validez-les :
-    ```bash
-    git commit -m "Ajout de feature-name"
-    ```
-4. Poussez vos modifications sur votre fork :
-    ```bash
-    git push origin feature-name
-    ```
-5. Créez une pull request.
+2. Créez une branche :
+   ```bash
+   git checkout -b nouvelle-fonction
+   ```
+3. Faites vos modifications :
+   ```bash
+   git commit -am "Ajout d'une nouvelle fonction"
+   ```
+4. Poussez votre branche :
+   ```bash
+   git push origin nouvelle-fonction
+   ```
+5. Ouvrez une pull request.
 
-## Licence
+---
 
-Ce projet est sous licence zlib/libpng. Consultez le fichier `raygui.h` pour plus de détails.
+## 📜 Licence
 
-Profitez de la planification de vos sessions d'étude !
+Projet sous licence zlib/libpng. Voir le fichier raygui.h pour plus d’informations.
+
+---
+
+🎓 Bonnes révisions !
+Simplifiez votre planning et concentrez-vous sur ce qui compte : apprendre efficacement.
