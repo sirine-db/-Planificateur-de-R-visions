@@ -44,7 +44,7 @@ Une application C pour gérer et planifier vos sessions d’étude, avec une **i
 
 2. Installez raylib :
 
-Téléchargez depuis raylib.com
+Téléchargez depuis [raylib](https://www.raylib.com/)
 
 Configurez les chemins d’inclusion et de bibliothèque (sous Windows)
 
